@@ -1,0 +1,17 @@
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Local secrets and Python-generated files
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+*.sqlite3
+venv/
+.venv/
+
+# Local databases and generated frontend output
+*.sqlite3
+frontend/dist/
